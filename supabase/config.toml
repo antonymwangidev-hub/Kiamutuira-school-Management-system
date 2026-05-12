@@ -1,0 +1,8 @@
+[functions.create-user]
+verify_jwt = false
+
+[functions.list-users]
+verify_jwt = false
+
+[functions.set-user-role]
+verify_jwt = false
